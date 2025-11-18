@@ -10,7 +10,7 @@ const colors = {
     'lucy-text-light': '#f0f0f0',
 };
 
-const Form = ({ onGoToSignup }) => {
+const LoginForm = ({ onGoToSignup }) => {
    
     const [showPassword, setShowPassword] = useState(false);
     const [email, setEmail] = useState('manailghouri@gmail.com');
@@ -145,4 +145,4 @@ const Form = ({ onGoToSignup }) => {
     );
 }
 
-export default Form;
+export default LoginForm;

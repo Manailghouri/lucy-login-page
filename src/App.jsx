@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import PromoBanner from './components/PromoBanner';
-import LoginForm from './components/form'; // Login Form component
-import SignUpForm from './components/SignUpForm'; // Sign Up Form component
+import LoginForm from './components/LoginForm'; 
+import SignUpForm from './components/SignUpForm'; 
 
 // Theme colors configuration
 const colors = {
