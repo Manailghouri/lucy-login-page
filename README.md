@@ -4,9 +4,8 @@ A modern, responsive login page for Lucy™ with glass morphism design and smoot
 
 ## 🚀 Live Demo
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/YOUR_DEPLOY_ID_HERE/deploy-status)](https://your-site-name.netlify.app)
 
-**Live URL:** [https://your-site-name.netlify.app](https://your-site-name.netlify.app)
+**Live URL:** [https://your-site-name.netlify.app](https://691c89911f6763675e3dab3d--lucyloginpg.netlify.app/)
 
 ## 📸 Screenshots
 
